@@ -6,7 +6,7 @@ Yogesh Paul · Himanshu Mishra · Vineet Kumar
 
 Microscopy Hackathon 3 · Challenge 3.19 · v1.0.0 · [Cite ScanWise](CITATION.cff) · [Licensing](COMMERCIAL_USE.md)
 
-A microscope has time to rescan two of four regions. Can disagreement between segmentation models tell us where to spend that time?
+A microscope has time to rescan two of four regions. This project objective is , "Can disagreement between segmentation models tell us where to spend that time?" 
 
 ![As-cast replay. Detail Nital and Detail Vilella were selected for high dwell. Both overview regions kept their original measurements.](figures/readme/selection.png)
 
