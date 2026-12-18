@@ -1,0 +1,9 @@
+# Windows CUDA environment actually used for the ResNet study (Python 3.13.18).
+# Install PyTorch/Torchvision CUDA 12.6 builds from the official PyTorch index.
+numpy==2.5.3
+scipy==1.18.1
+pandas==3.0.5
+matplotlib==3.11.2
+Pillow==12.3.0
+torch==2.14.1+cu126
+torchvision==0.29.1+cu126

@@ -1,0 +1,11 @@
+# Third-party notices and distribution boundaries
+
+**HCCI dataset.** The selected image and mask source is [Zenodo record 21931379](https://doi.org/10.5281/zenodo.21931379), by Björn-Ivo Bachmann, Marie Stiefel, Martin Müller and Frank Thomas Mücklich. The challenge starter identifies the dataset licence as [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). This release distributes only small derived per-region fractions, scores, tables and plots. Changes include selecting Helios NanoLab 10 kV acquisition pairs, central 1024² cropping, binary carbide extraction, model predictions, fusion, and figures. The raw images, annotations and selected masks are not included. Cite the record and preserve attribution when reusing the derived outputs.
+
+**Challenge starter.** The upstream [DL4EM starter](https://github.com/DL4EM/michack3-reliable-sem) is pinned at commit `9521d94c5ecef9b7bf823643dae11a317b577593` and is covered by its [MIT licence text](STARTER_MIT_LICENSE.txt). The starter code itself is not vendored here. Our preparation instructions, official cost definition and baseline references are adapted from it. Its licence applies to the upstream starter, **not automatically to this entire release**.
+
+**MicroNet.** The external [NASA pretrained-microscopy-models repository](https://github.com/nasa/pretrained-microscopy-models) carries an MIT licence; the [ResNet34 MicroNet model card](https://huggingface.co/jstuckner/microscopy-resnet34-micronet) also states MIT. No third-party weight file is distributed. Users obtain it themselves and verify the checksum in [reproducibility](REPRODUCIBILITY.md). MicroNet training-image overlap with the HCCI acquisitions is unresolved.
+
+**Other software.** Python dependencies and their own licences remain with their maintainers. Version lists are in the requirements files. The [ScanWise licensing notice](../COMMERCIAL_USE.md) specifies terms for original contributions. See [citations](CITATIONS.md) for the papers informing the experimental design.
+
+The README selection graphic shows rendered compact U-Net probability predictions on four as-cast low-dwell crops derived from the credited HCCI dataset. The ranking values come from separate MicroNet predictions. The other README plots use the archived allocation tables. The static README images are separate from the offline replay outputs.

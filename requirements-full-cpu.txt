@@ -1,0 +1,11 @@
+# Earlier CPU RF/compact environment from the prior audited release (Python 3.10.12).
+# PyTorch CPU wheel may require the official PyTorch index for this exact build.
+numpy==2.2.6
+scipy==1.15.3
+pandas==2.3.3
+matplotlib==3.10.9
+scikit-learn==1.7.2
+scikit-image==0.25.2
+Pillow==12.3.0
+openpyxl==3.1.5
+torch==2.14.1+cpu

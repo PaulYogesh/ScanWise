@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "verified_mae_pp": {
+    "fitted/always_high": 20.972919464111328,
+    "fitted/always_low": 20.058671633402508,
+    "fitted/quality_gate": 22.349127133687336,
+    "fitted/quality_gate_abstain": 50.9033203125,
+    "fitted/random_upgrade": 19.47953701019287,
+    "fitted/training_mean": 14.259135723114014,
+    "otsu/always_high": 14.40585454305013,
+    "otsu/always_low": 15.6678835550944,
+    "otsu/quality_gate": 15.090123812357584,
+    "otsu/quality_gate_abstain": 35.33369700113932,
+    "otsu/random_upgrade": 14.429012934366861,
+    "otsu/training_mean": 14.259135723114014
+  }
+}

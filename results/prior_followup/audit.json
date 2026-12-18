@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "source_sha256": "687b25855370060ee8ca690004bfb52a4af651c7d402ebc662f0f2a68280fc41",
+  "checked_regions": 12,
+  "checked_specimens": 3,
+  "checked_control_rows": 36,
+  "macro_recomputed_pp": {
+    "new_low": 21.90220355987549,
+    "new_high": 25.645748774210613,
+    "otsu_low": 15.6678835550944,
+    "otsu_high": 14.40585454305013,
+    "training_mean": 14.259135723114014
+  }
+}

@@ -1,0 +1,10 @@
+# Scientific limits
+
+- This is a **post-hoc exploratory** chain. Official aggregate and region results, and prior outer-fold outcomes, were seen before the fusion protocol. The frozen ranking was itself chosen in an earlier exploratory study. Comparing 20 planned estimators can make the lowest observed error optimistic.
+- There are three independent specimen/material states, with four correlated regions each. Detail/overview nesting, etchant and state effects cannot be separated here. Region-level sensitivity is descriptive; it does not turn 12 ROIs into 12 specimens.
+- The reference is a shared, propagated carbide mask informed by complementary views, not independent material truth. Low/high image registration is approximate. Same-view pixel fusion uses a shared crop grid; cross-view pixel F/G requires a separately verified registration before spatial interpretation.
+- The MicroNet pretraining paper predates the HCCI data release, but its image-level manifest is unavailable. Training-image overlap with these acquisitions cannot be ruled out. The low-view transfer gain is therefore provisional.
+- At k=2 the same-view pixel median improves mostly in AsCast. Q980_0h_WC remains comparatively difficult, and a high view can worsen a region. The ±5 pp tolerance outcome is separate from MAE; lower MAE does not imply reliable acceptance.
+- The one ROI accepted by the existing quality gate was incorrect for the two selected strategies. These data do not establish calibration, a stopping controller or an uncertainty guarantee.
+- HE is a simulator dwell-pixel cost proxy, not measured microscope wall time, beam dose or physical productivity. The batch replay assumes all low views already exist and requests high BSE views in one batch; it does not establish a sequential instrument policy.
+- The quick replay verifies derived fraction arithmetic, selection, costs, grouped source IDs and exact random enumeration. It cannot recompute pixel masks, block MAE, IoU, training or registration without excluded raw data and probability arrays. Full training is documented but was not run for this release.

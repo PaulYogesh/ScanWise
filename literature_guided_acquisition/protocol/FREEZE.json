@@ -1,0 +1,9 @@
+{
+  "frozen_at_cet": "2026-12-17T16:56:13+01:00",
+  "before_outer_training": true,
+  "protocol_sha256": "006e380c75cb49be9377d441966b094d3e408ffef76175eb2e4f11caf8f6a63c",
+  "train_unet_sha256": "375030a25a2c1c6c69c5ade1d00e6ea4132c2b9213c56d211cf8c285be3df5f8",
+  "evaluate_measurement_sha256": "8343d850e11fa3b9e06809f0efb786c44fdef11673dcc15c1b1874064983f274",
+  "evaluate_allocation_sha256": "fcc3269252ae3e2a17e2a4fc83f2ea08e6193b3a58492721167b5afebce94be5",
+  "micronet_weights_sha256": "b01700015c2fe5e24e77be7125e9a0dbf2e5ee1c8cdf2389fa8878a7fb904dfc"
+}

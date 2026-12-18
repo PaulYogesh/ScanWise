@@ -1,0 +1,11 @@
+{
+  "status": "pass",
+  "frozen_hashes": "match",
+  "cuda_models": 18,
+  "measurement_rows": 264,
+  "decision_rows": 300,
+  "exact_random_subsets": 48,
+  "macro_random_combinations": 346,
+  "curve_rows": 25,
+  "grouped_inner_targets": 24
+}

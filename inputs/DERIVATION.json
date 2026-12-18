@@ -1,0 +1,16 @@
+{
+  "derivation": "Direct row projection from copied per-ROI measurement and frozen low-view ranking tables; no aggregate-number reconstruction.",
+  "predictions": 480,
+  "reference_regions": 12,
+  "ranking_regions": 12,
+  "fold_records": 18,
+  "source_sha256": {
+    "results/fusion/measurement_per_roi.csv": "6adc11b5af9098fe9ea2d7e2cbd96ff8abb95ea494f2d02422d1870d2cbed4b4",
+    "results/literature/policy_scores_no_labels.csv": "78c88a4cec32127ade5fadfc21983391e552d9b055b52aae599084640c057c0c"
+  },
+  "release_sha256": {
+    "results/fusion/measurement_per_roi.csv": "4150a5f335984969e19d898d43c6a05f41e791a266973df86640702142eb222e",
+    "results/literature/policy_scores_no_labels.csv": "6c5e7e4055d749e62f6f65e9784ee006189d24664913451ce514d4c1a3cc2321"
+  },
+  "line_endings": "Original source SHA256 values use CRLF. Git release SHA256 values use LF."
+}

@@ -1,0 +1,19 @@
+estimator,held_out_specimen,train_specimens,source_run
+compact,AsCast,Q980_0h_WC|Q980_9h_AC,adaptive_acquisition/results/unet/outer_AsCast/run.json
+random_s11,AsCast,Q980_0h_WC|Q980_9h_AC,literature_guided_acquisition/results/models/outer_AsCast_random_s11/run.json
+micronet_s11,AsCast,Q980_0h_WC|Q980_9h_AC,literature_guided_acquisition/results/models/outer_AsCast_micronet_s11/run.json
+micronet_s23,AsCast,Q980_0h_WC|Q980_9h_AC,literature_guided_acquisition/results/models/outer_AsCast_micronet_s23/run.json
+micronet_s37,AsCast,Q980_0h_WC|Q980_9h_AC,literature_guided_acquisition/results/models/outer_AsCast_micronet_s37/run.json
+rf,AsCast,Q980_0h_WC|Q980_9h_AC,infotransfer/scripts/stage3_run.py --group loso --est rf
+compact,Q980_0h_WC,AsCast|Q980_9h_AC,adaptive_acquisition/results/unet/outer_Q980_0h_WC/run.json
+random_s11,Q980_0h_WC,AsCast|Q980_9h_AC,literature_guided_acquisition/results/models/outer_Q980_0h_WC_random_s11/run.json
+micronet_s11,Q980_0h_WC,AsCast|Q980_9h_AC,literature_guided_acquisition/results/models/outer_Q980_0h_WC_micronet_s11/run.json
+micronet_s23,Q980_0h_WC,AsCast|Q980_9h_AC,literature_guided_acquisition/results/models/outer_Q980_0h_WC_micronet_s23/run.json
+micronet_s37,Q980_0h_WC,AsCast|Q980_9h_AC,literature_guided_acquisition/results/models/outer_Q980_0h_WC_micronet_s37/run.json
+rf,Q980_0h_WC,AsCast|Q980_9h_AC,infotransfer/scripts/stage3_run.py --group loso --est rf
+compact,Q980_9h_AC,AsCast|Q980_0h_WC,adaptive_acquisition/results/unet/outer_Q980_9h_AC/run.json
+random_s11,Q980_9h_AC,AsCast|Q980_0h_WC,literature_guided_acquisition/results/models/outer_Q980_9h_AC_random_s11/run.json
+micronet_s11,Q980_9h_AC,AsCast|Q980_0h_WC,literature_guided_acquisition/results/models/outer_Q980_9h_AC_micronet_s11/run.json
+micronet_s23,Q980_9h_AC,AsCast|Q980_0h_WC,literature_guided_acquisition/results/models/outer_Q980_9h_AC_micronet_s23/run.json
+micronet_s37,Q980_9h_AC,AsCast|Q980_0h_WC,literature_guided_acquisition/results/models/outer_Q980_9h_AC_micronet_s37/run.json
+rf,Q980_9h_AC,AsCast|Q980_0h_WC,infotransfer/scripts/stage3_run.py --group loso --est rf

@@ -1,0 +1,13 @@
+{
+  "status": "pass",
+  "protocol_sha256": "2a86d6a5a18f249fd3ce1b5b169f412693240c4091c276fc604e90beefde0afe",
+  "previous_manifest_files_unchanged": 218,
+  "outer_inventory": 144,
+  "inner_random_runs": 6,
+  "weight_groups": 27,
+  "measurement_rows": 480,
+  "allocation_rows": 1200,
+  "subset_rows": 960,
+  "curve_rows": 100,
+  "independent_subset_and_macro_recomputations": "pass"
+}
